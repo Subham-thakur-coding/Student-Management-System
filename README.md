@@ -250,8 +250,8 @@ Users can search for a student using the student's ID.
 The application uses SQL `LEFT JOIN` to retrieve information from multiple tables.
 
 Example:
-
-```sql
+sql
+```
 SELECT
     s.student_id,
     s.student_name,
